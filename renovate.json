@@ -4,7 +4,7 @@
     "config:best-practices"
   ],
   "constraints": {
-    "golang": "1.23.0"
+    "golang": "1.27.5"
   },
   "vulnerabilityAlerts": {
     "branchTopic": "{{{datasource}}}-{{{depNameSanitized}}}-{{{vulnerabilitySeverity}}}-vulnerability",
