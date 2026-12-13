@@ -1,6 +1,6 @@
 module example
 
-go 1.25.4
+go 1.26.0
 
 toolchain go1.26.5
 
@@ -12,7 +12,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.30.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.27.0
 	github.com/oapi-codegen/nullable v1.0.0
-	golang.org/x/net v0.52.0
+	golang.org/x/net v0.64.0
 )
 
 require (
@@ -32,5 +32,5 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.22.0 // indirect
 	github.com/aws/smithy-go v1.20.2 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
-	golang.org/x/text v0.35.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 )
